@@ -1,5 +1,242 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "0.0.0",
-  "patches": []
+  "version": "0.1.0",
+  "patches": [
+    {
+      "name": "Cor de destaque",
+      "description": "Define as cores de destaque do tema claro e do escuro.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp.w4b",
+          "name": "WhatsApp Business",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#008069",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.26.49.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "day",
+          "title": "Destaque claro (#RRGGBB)",
+          "description": null,
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "#006B60",
+          "values": null
+        },
+        {
+          "key": "night",
+          "title": "Destaque escuro (#RRGGBB)",
+          "description": null,
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "#6AE0C8",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Fundo claro",
+      "description": "Personaliza o fundo das janelas que usam o tema claro do Business.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp.w4b",
+          "name": "WhatsApp Business",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#008069",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.26.49.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "color",
+          "title": "Fundo claro (#RRGGBB)",
+          "description": null,
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "#F5F7F6",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Fundo escuro e AMOLED",
+      "description": "Define o fundo do tema escuro. Preto puro é a opção AMOLED.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp.w4b",
+          "name": "WhatsApp Business",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#008069",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.26.49.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "color",
+          "title": "Fundo escuro (#RRGGBB)",
+          "description": null,
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "#000000",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Nome no launcher",
+      "description": "Define o nome mostrado pelo Android.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp.w4b",
+          "name": "WhatsApp Business",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#008069",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.26.49.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "label",
+          "title": "Nome",
+          "description": null,
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "WhatsApp Business 2",
+          "values": null
+        }
+      ]
+    },
+    {
+      "name": "Segunda instalação",
+      "description": "Isola o pacote Android, permissões próprias, provedores e tipo de conta. Experimental.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp.w4b",
+          "name": "WhatsApp Business",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#008069",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.26.49.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Ícone alternativo",
+      "description": "Usa um dos ícones já incluídos no Business.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp.w4b",
+          "name": "WhatsApp Business",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#008069",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.26.49.1",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "alias",
+          "title": "Ícone",
+          "description": null,
+          "required": false,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "AppIcon01",
+          "values": {
+            "AppIcon01": "AppIcon01",
+            "AppIcon02": "AppIcon02",
+            "AppIcon03": "AppIcon03",
+            "AppIcon04": "AppIcon04",
+            "AppIcon05": "AppIcon05",
+            "AppIcon06": "AppIcon06",
+            "AppIcon07": "AppIcon07",
+            "AppIcon08": "AppIcon08",
+            "AppIcon09": "AppIcon09",
+            "AppIcon10": "AppIcon10",
+            "AppIcon11": "AppIcon11",
+            "AppIcon12": "AppIcon12",
+            "AppIcon13": "AppIcon13",
+            "AppIcon14": "AppIcon14"
+          }
+        }
+      ]
+    }
+  ]
 }

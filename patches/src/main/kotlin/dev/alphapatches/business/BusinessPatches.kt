@@ -6,7 +6,7 @@ import app.morphe.patcher.xml.XmlElement
 private const val ORIGINAL = "com.whatsapp.w4b"
 private const val CLONE = "com.whatsapp.w4a"
 private const val NAME = "android:name"
-private val target = Compatibility(
+internal val target = Compatibility(
     name = "WhatsApp Business", packageName = ORIGINAL, apkFileType = ApkFileType.APKM,
     appIconColor = 0x008069, targets = listOf(AppTarget(version = "2.26.49.1", isExperimental = true))
 )
