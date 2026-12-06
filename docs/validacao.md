@@ -18,8 +18,10 @@ As duas entradas de fundo resultaram em #FFF5F7F6 no modo padrão e #FF000000 em
 | --- | --- |
 | Compilar, carregar o pacote no Desktop e aplicar os patches | Verificado com os arquivos acima. |
 | Alinhamento e assinatura usando chave temporária de laboratório | Verificados com Android Build Tools 36. A chave definitiva pertence ao usuário. |
-| Importar e aplicar no Manager em Android | Pendente de aparelho compatível. |
-| Coexistência, inicialização, autenticação e atualização por cima | Pendentes de teste em aparelho e, para autenticação, número secundário. |
+| Ler o pacote de patches e gerar o aplicativo no Morphe | Confirmado pelo usuário em 06/12/2026. Seleção de patches ainda não informada. |
+| Instalação e primeira abertura | O usuário conseguiu abrir o app e ver a tela inicial. Observou um ícone preto. |
+| Avançar no cadastro | Ao tocar em “Concordar e continuar”, o app fecha. Causa pendente de diagnóstico no aparelho. Autenticação ainda não avaliada. |
+| Coexistência e atualização por cima | Pendentes de verificação no aparelho. |
 | Catálogo, etiquetas, respostas rápidas, saudação, ausência e perfil | Pendentes de sessão autenticada. |
 | Conversas, envio de mídia, documentos, áudio, chamadas e vídeo | Pendentes de teste de envio e recebimento com outro participante. |
 | Status, comunidades, notificações, links, contatos e dispositivos conectados | Pendentes. Testar também após reiniciar o aparelho e com o outro Business aberto. |
