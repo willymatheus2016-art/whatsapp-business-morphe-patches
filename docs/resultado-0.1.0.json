@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "packageName": "com.whatsapp.w4b",
+  "packageVersion": "2.26.49.1",
+  "isMount": false,
+  "appliedPatches": [
+    "Cor de destaque",
+    "Fundo claro",
+    "Fundo escuro e AMOLED",
+    "Nome no launcher",
+    "Segunda instalação",
+    "Ícone alternativo"
+  ],
+  "failedPatches": [],
+  "stepResults": [
+    {
+      "step": "PATCHING",
+      "success": true
+    },
+    {
+      "step": "REBUILDING",
+      "success": true
+    }
+  ],
+  "outputPackage": "com.whatsapp.w4a",
+  "bundleSha256": "50b1600cd7206bc0f076a817d30552cca37b9d000eb4ecc186ea18c2f658a62d",
+  "deviceInstallation": "untested",
+  "officialRegistration": "untested"
+}
