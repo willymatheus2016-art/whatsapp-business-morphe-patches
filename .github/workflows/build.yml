@@ -1,0 +1,27 @@
+name: Build de patches
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+  packages: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compilar e gerar catálogo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash gradlew :patches:buildAndroid :patches:generatePatchesList --no-daemon
+      - name: Conferir pacote e catálogo
+        run: python3 tests/check_bundle.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: business-companion-patches
+          path: |
+            patches/build/libs/*.mpp
+            patches-list.json
+          if-no-files-found: error
