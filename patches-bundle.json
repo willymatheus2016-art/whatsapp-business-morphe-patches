@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-06T20:33:18",
+  "description": "Pacote experimental para WhatsApp Business 2.26.49.1. Vinculação por QR em teste.",
+  "download_url": "https://raw.githubusercontent.com/willymatheus2016-art/whatsapp-business-morphe-patches/bd46319487db69401a373cc7a293f70d28bf53fa/dist/0.1.0/patches-0.1.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "0.1.0"
 }
