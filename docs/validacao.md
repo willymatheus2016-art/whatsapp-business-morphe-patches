@@ -92,3 +92,7 @@ Registre se o launcher abre, se permanece aberto, se o cadastro aceita o número
 Para repetir a conferência dos seis patches, use Python com androguard 4.x e execute `python tests/verify_business.py base.apk business2.apk` com os seis patches habilitados e suas opções padrão. O APK assinado no laboratório passou nesse teste. As versões com três e seis patches foram assinadas pela mesma chave de laboratório. A atualização instalada e a preservação de conversas ainda precisam de teste.
 
 O pacote em `dist/0.1.0/` é o .mpp extraído da execução 47698204014 do GitHub Actions. O SHA-256 do .mpp é `50b1600cd7206bc0f076a817d30552cca37b9d000eb4ecc186ea18c2f658a62d`. Esse arquivo específico foi aplicado aos três módulos no Desktop, com os seis patches habilitados, e a saída assinada passou pelo verificador.
+
+### Segundo relato no POCO, 07/12/2026
+
+O processo identificado desta vez foi `com.whatsapp.w4b.morphe`. O primeiro era `com.whatsapp.w4a`. Nos dois, `RegisterPhone.onCreate` terminou com `Please set reporter for SecurePendingIntent library`. O relato atual confirma a abertura de uma instalação com outro identificador. A seleção de patches que a gerou e o resultado de um teste isolado da versão `.w4a` continuam desconhecidos. O erro ocorre antes da entrada do número. Nenhum dos dois registros demonstra falha de leitura do QR ou rejeição do número pelo serviço.
