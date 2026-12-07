@@ -1,6 +1,6 @@
 # Business Companion Patches
 
-Pacote experimental para o WhatsApp Business 2.26.49.1, compatível com a infraestrutura do Morphe. O objetivo é manter a instalação oficial e testar uma segunda instalação com o identificador `com.whatsapp.w4a`. O clone depende da aceitação do aplicativo e dos serviços da Meta.
+Pacote experimental para o WhatsApp Business 2.26.49.1, compatível com a infraestrutura do Morphe. A prioridade é vincular `com.whatsapp.w4a` como aparelho adicional de uma conta autorizada pelo Business oficial. O [roteiro de vinculação no POCO](docs/vinculacao.md) descreve como testar a exibição do QR e a sincronização. O fluxo ainda está em validação.
 
 [Baixar o pacote experimental 0.1.0](dist/0.1.0/patches-0.1.0.mpp) · [Build verificado no GitHub Actions](https://github.com/willymatheus2016-art/whatsapp-business-morphe-patches/actions/runs/47698204014)
 
