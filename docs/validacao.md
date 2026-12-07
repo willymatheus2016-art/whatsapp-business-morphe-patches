@@ -20,7 +20,7 @@ As duas entradas de fundo resultaram em #FFF5F7F6 no modo padrão e #FF000000 em
 | Alinhamento e assinatura usando chave temporária de laboratório | Verificados com Android Build Tools 36. A chave definitiva pertence ao usuário. |
 | Ler o pacote de patches e gerar o aplicativo no Morphe | Confirmado pelo usuário em 06/12/2026. Seleção de patches ainda não informada. |
 | Instalação e primeira abertura | O usuário conseguiu abrir o app e ver a tela inicial. Observou um ícone preto. |
-| Avançar no cadastro | Ao tocar em “Concordar e continuar”, o app fecha. Causa pendente de diagnóstico no aparelho. Autenticação ainda não avaliada. |
+| Avançar no cadastro | Ao tocar em “Concordar e continuar”, o app fecha. Log recebido em 07/12/2026: RegisterPhone.onCreate falha com IllegalArgumentException e a mensagem `Please set reporter for SecurePendingIntent library`. A biblioteca informa que seu reporter não foi configurado. A origem dessa condição ainda não foi determinada. Autenticação ainda não avaliada. |
 | Coexistência e atualização por cima | Pendentes de verificação no aparelho. |
 | Catálogo, etiquetas, respostas rápidas, saudação, ausência e perfil | Pendentes de sessão autenticada. |
 | Conversas, envio de mídia, documentos, áudio, chamadas e vídeo | Pendentes de teste de envio e recebimento com outro participante. |
