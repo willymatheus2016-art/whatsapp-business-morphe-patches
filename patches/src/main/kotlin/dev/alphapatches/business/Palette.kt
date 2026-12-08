@@ -42,3 +42,24 @@ val accentPatch = patch(name = "Cor de destaque", description = "Define as cores
         setColors(true, accent, night)
     }
 }
+
+
+// Presets inspired by the reference mod's theme customization.
+// Uses the already identified resources for the declared experimental target.
+val themePresetPatch = patch(name = "Custom theme presets", description = "Aplica uma paleta completa de fundo e destaque. Use sem os patches de cores individuais.", default = false) {
+    compatibleWith(target)
+    val preset by stringOption(key = "preset", title = "Tema", default = "AMOLED", values = listOf("AMOLED", "Ocean", "Graphite", "Forest").associateWith { it }, required = true)
+    execute {
+        val palette = when (preset) {
+            "AMOLED" -> listOf("#FFFFFF", "#000000", "#006B60", "#6AE0C8")
+            "Ocean" -> listOf("#EDF6FC", "#101D2C", "#175F92", "#83C9FF")
+            "Graphite" -> listOf("#F4F4F4", "#181818", "#505050", "#C5C5C5")
+            "Forest" -> listOf("#EDF5EC", "#13241A", "#306840", "#9CD5A4")
+            else -> error("Tema desconhecido: $preset")
+        }
+        setColors(false, surface, palette[0])
+        setColors(true, surface, palette[1])
+        setColors(false, accent, palette[2])
+        setColors(true, accent, palette[3])
+    }
+}
