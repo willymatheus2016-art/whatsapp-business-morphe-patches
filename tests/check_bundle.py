@@ -17,7 +17,7 @@ class BundleTest(unittest.TestCase):
 
     def test_catalog(self):
         patches = json.loads(Path("patches-list.json").read_text())["patches"]
-        self.assertEqual({p["name"] for p in patches}, {"Nome no launcher", "Segunda instalação", "Ícone alternativo", "Fundo claro", "Fundo escuro e AMOLED", "Cor de destaque"})
+        self.assertEqual({p["name"] for p in patches}, {"Custom app name", "Independent installation", "Custom app icon", "Fundo claro", "Fundo escuro e AMOLED", "Cor de destaque", "Custom theme presets"})
         for item in patches:
             metadata = json.dumps(item, ensure_ascii=False)
             self.assertIn("com.whatsapp.w4b", metadata)
