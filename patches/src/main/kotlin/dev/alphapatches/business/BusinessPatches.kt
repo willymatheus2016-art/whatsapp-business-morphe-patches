@@ -16,7 +16,7 @@ private fun XmlElement.isLauncher() = children("intent-filter").any { filter ->
         filter.children("category").any { it.attribute(NAME) == "android.intent.category.LAUNCHER" }
 }
 
-val labelPatch = patch(name = "Nome no launcher", description = "Define o nome mostrado pelo Android.") {
+val labelPatch = patch(name = "Custom app name", description = "Define o nome mostrado pelo Android.") {
     compatibleWith(target)
     val label by stringOption(key = "label", default = "WhatsApp Business 2", title = "Nome", required = true)
     execute {
@@ -30,18 +30,19 @@ val labelPatch = patch(name = "Nome no launcher", description = "Define o nome m
     }
 }
 
-val iconPatch = patch(name = "Ícone alternativo", description = "Usa um dos ícones já incluídos no Business.", default = false) {
+val iconPatch = patch(name = "Custom app icon", description = "Usa um dos ícones já incluídos no Business.", default = false) {
     compatibleWith(target)
     val aliases = (1..14).map { "AppIcon" + it.toString().padStart(2, '0') }
     val selected by stringOption(key = "alias", default = aliases.first(), values = aliases.associateWith { it }, title = "Ícone")
     execute {
         resourceXml("AndroidManifest.xml").use { xml ->
             val app = xml.root.children("application").single()
-            val alias = app.children("activity-alias").single { it.attribute(NAME) == "com.whatsapp.$selected" }
+            val alias = app.children("activity-alias").singleOrNull { it.attribute(NAME) == "com.whatsapp.$selected" }
+                ?: error("Ícone não disponível nesta versão: $selected")
             val icon = requireNotNull(alias.attribute("android:icon")) { "Ícone ausente no alias escolhido." }
             for (entry in listOf(app) + app.children.filter { it.isLauncher() }) {
                 entry.setAttribute("android:icon", icon)
-                if (entry.hasAttribute("android:roundIcon")) entry.setAttribute("android:roundIcon", icon)
+                if (entry == app || entry.hasAttribute("android:roundIcon")) entry.setAttribute("android:roundIcon", icon)
             }
         }
     }
@@ -54,7 +55,7 @@ private fun permissionName(old: String): String = when {
     else -> error("Permissão declarada desconhecida: $old")
 }
 
-val clonePatch = patch(name = "Segunda instalação", description = "Isola o pacote Android, permissões próprias, provedores e tipo de conta. Experimental.") {
+val clonePatch = patch(name = "Independent installation", description = "Isola a identidade Android. Experimental; inicialização e login não validados.", default = false) {
     compatibleWith(target)
     execute {
         resourceXml("AndroidManifest.xml").use { xml ->
